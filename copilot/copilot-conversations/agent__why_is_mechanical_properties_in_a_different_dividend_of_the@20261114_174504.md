@@ -7,7 +7,7 @@ tags:
   - copilot-conversation
 agentLabel: "Mechanical properties placement in notes"
 usage: '{"usedTokens":61069,"contextWindow":200000,"updatedAt":1794658826210}'
-lastAccessedAt: 1795943017837
+lastAccessedAt: 1796029606404
 ---
 
 **user**: why is mechanical properties in a different dividend of the noteS?
